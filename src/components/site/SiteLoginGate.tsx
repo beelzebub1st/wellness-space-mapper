@@ -4,7 +4,7 @@ import { useRouter } from "next/navigation";
 import { useState, useTransition } from "react";
 import { BrandLogo } from "@/components/brand/BrandLogo";
 import { VaultFieldLazy } from "@/components/three/VaultFieldLazy";
-import { investorLogin } from "@/lib/actions/investor";
+import { siteLogin } from "@/lib/actions/site-gate";
 
 const field =
   "w-full rounded-sm border border-[color:var(--brass)]/30 bg-[color:var(--ink)] px-3 py-2.5 text-sm text-[color:var(--stone)] placeholder:text-[color:var(--mist)]/55 focus:border-[color:var(--brass)] focus:outline-none";
@@ -29,7 +29,7 @@ export function SiteLoginGate({ nextPath }: { nextPath: string }) {
           action={(fd) => {
             start(async () => {
               setError(null);
-              const res = await investorLogin(fd);
+              const res = await siteLogin(fd);
               if (!res.ok) {
                 setError(res.error);
                 return;
@@ -42,10 +42,10 @@ export function SiteLoginGate({ nextPath }: { nextPath: string }) {
           <div className="text-center">
             <div className="mx-auto mb-4 h-px w-12 bg-[color:var(--brass)]/70" aria-hidden />
             <div className="font-display text-2xl tracking-tight text-[color:var(--stone)] sm:text-[1.75rem]">
-              Secure access
+              Site access
             </div>
             <p className="mt-2 text-sm leading-relaxed text-[color:var(--mist)]">
-              Sign in to view Wellness Tech facilities and the Investor Data Room.
+              Sign in to browse Wellness Tech facilities. The Investor Data Room requires a second login.
             </p>
           </div>
           <div className="space-y-3">
@@ -55,8 +55,8 @@ export function SiteLoginGate({ nextPath }: { nextPath: string }) {
                 name="email"
                 type="email"
                 required
-                autoComplete="email"
-                placeholder="you@firm.com"
+                autoComplete="username"
+                placeholder="guest@wellnesstech.local"
                 className={field}
               />
             </label>

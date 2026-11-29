@@ -1,14 +1,14 @@
 import { AtelierHero } from "@/components/facility/AtelierHero";
 import { FlagshipExplorer } from "@/components/facility/FlagshipExplorer";
 import { SiteChrome } from "@/components/site/SiteChrome";
-import { getSiteInvestorName } from "@/lib/auth/site-session";
+import { getSiteGuestName } from "@/lib/auth/site-session";
 import { flagshipCopy } from "@/data/flagship";
 import reception from "@/assets/reception.jpg";
 
 export default async function FlagshipPage() {
-  const investorName = await getSiteInvestorName();
+  const siteName = await getSiteGuestName();
   return (
-    <SiteChrome active="/" investorName={investorName}>
+    <SiteChrome active="/" siteName={siteName}>
       <AtelierHero
         image={reception}
         brand={flagshipCopy.brand}

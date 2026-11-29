@@ -26,8 +26,9 @@ export function middleware(req: NextRequest) {
   const { pathname } = req.nextUrl;
   if (isPublic(pathname)) return NextResponse.next();
 
-  const session = req.cookies.get("wt-investor")?.value;
-  if (session) return NextResponse.next();
+  // First gate only — Data Room still requires a second investor login.
+  const site = req.cookies.get("wt-site")?.value;
+  if (site) return NextResponse.next();
 
   const url = req.nextUrl.clone();
   url.pathname = "/login";

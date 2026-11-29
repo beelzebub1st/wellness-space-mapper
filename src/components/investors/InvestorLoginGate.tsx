@@ -38,8 +38,8 @@ export function InvestorLoginGate() {
             Investor Data Room
           </h1>
           <p className="type-lead mt-5 text-[color:var(--mist)]">
-            A private diligence workspace for authorized investors — facility truth, capital progress, and direct
-            access to the Wellness Tech team.
+            Second sign-in for authorized investors — Data Bank, funding, Q&A, and direct access to the Wellness Tech
+            team.
           </p>
 
           <ul className="mt-10 space-y-5">

@@ -13,6 +13,7 @@ import {
   getPortalExtras,
   listInvestorQuestions,
 } from "@/lib/actions/investor";
+import { getSiteGuestName } from "@/lib/auth/site-session";
 
 export const metadata = {
   title: "Investor Data Room",
@@ -20,10 +21,14 @@ export const metadata = {
 };
 
 export default async function InvestorsPage() {
-  const bank = await getDataBankState();
+  const [bank, siteName] = await Promise.all([getDataBankState(), getSiteGuestName()]);
 
   return (
-    <SiteChrome active="/investors" investorName={bank.unlocked ? bank.name : null}>
+    <SiteChrome
+      active="/investors"
+      siteName={siteName}
+      investorName={bank.unlocked ? bank.name : null}
+    >
       {!bank.unlocked ? (
         <InvestorLoginGate />
       ) : (

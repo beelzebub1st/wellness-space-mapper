@@ -16,14 +16,19 @@ export function SiteChrome({
   children,
   active,
   hideHeader = false,
+  siteName,
   investorName,
 }: {
   children: ReactNode;
   active?: (typeof nav)[number]["href"];
   hideHeader?: boolean;
+  /** First gate — site browse access */
+  siteName?: string | null;
+  /** Second gate — Investor Data Room */
   investorName?: string | null;
 }) {
   const [open, setOpen] = useState(false);
+  const showHeaderActions = Boolean(siteName || investorName);
 
   return (
     <div className="min-h-screen bg-[color:var(--ink)] text-[color:var(--stone)]">
@@ -67,7 +72,9 @@ export function SiteChrome({
                 );
               })}
             </nav>
-            {investorName ? <InvestorHeaderActions name={investorName} /> : null}
+            {showHeaderActions ? (
+              <InvestorHeaderActions siteName={siteName} investorName={investorName} />
+            ) : null}
           </div>
 
           <button
@@ -114,9 +121,9 @@ export function SiteChrome({
                 </Link>
               );
             })}
-            {investorName ? (
+            {showHeaderActions ? (
               <div className="mt-2 border-t border-[color:var(--brass)]/15 px-4 py-3">
-                <InvestorHeaderActions name={investorName} />
+                <InvestorHeaderActions siteName={siteName} investorName={investorName} />
               </div>
             ) : null}
           </nav>

@@ -8,6 +8,13 @@ export type InvestorSession = {
   email?: string;
 };
 
+/** First gate — browse Flagship / JOA / KIAN (not the Data Room). */
+export type SiteSession = {
+  unlocked?: boolean;
+  name?: string;
+  email?: string;
+};
+
 export type AdminSession = { admin?: boolean };
 
 function secret() {
@@ -58,6 +65,19 @@ async function setCookie(name: string, value: string, maxAge: number) {
 async function clearCookie(name: string) {
   const jar = await cookies();
   jar.delete(name);
+}
+
+export async function getSiteSession(): Promise<SiteSession> {
+  const jar = await cookies();
+  return readToken<SiteSession>(jar.get("wt-site")?.value, "wt-site") ?? {};
+}
+
+export async function setSiteSession(data: SiteSession) {
+  await setCookie("wt-site", signToken(data, "wt-site", 60 * 60 * 24 * 7), 60 * 60 * 24 * 7);
+}
+
+export async function clearSiteSession() {
+  await clearCookie("wt-site");
 }
 
 export async function getInvestorSession(): Promise<InvestorSession> {

@@ -2,7 +2,7 @@ import { AtelierHero } from "@/components/facility/AtelierHero";
 import { FacilityWing } from "@/components/facility/FacilityWing";
 import { MovementStudioShowcase } from "@/components/facility/MovementStudioShowcase";
 import { SiteChrome } from "@/components/site/SiteChrome";
-import { getSiteInvestorName } from "@/lib/auth/site-session";
+import { getSiteGuestName } from "@/lib/auth/site-session";
 import {
   joaAllocation,
   joaCopy,
@@ -21,10 +21,10 @@ export const metadata = {
 
 export default async function JoaPage() {
   const rooms = [mainFitness, imooveDetail, ...treatmentRooms, washroom];
-  const investorName = await getSiteInvestorName();
+  const siteName = await getSiteGuestName();
 
   return (
-    <SiteChrome active="/joa" investorName={investorName}>
+    <SiteChrome active="/joa" siteName={siteName}>
       <AtelierHero
         image={joaFitness}
         brand={joaCopy.brand}
