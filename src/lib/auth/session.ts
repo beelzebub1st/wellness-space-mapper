@@ -15,10 +15,10 @@ function secret() {
 }
 
 function cookieSecure() {
-  return (
-    process.env.COOKIE_SECURE === "true" ||
-    (process.env.COOKIE_SECURE !== "false" && process.env.NODE_ENV === "production" && process.env.COOKIE_SECURE !== "0")
-  );
+  // Prefer explicit flag; otherwise secure cookies on HTTPS production.
+  if (process.env.COOKIE_SECURE === "false" || process.env.COOKIE_SECURE === "0") return false;
+  if (process.env.COOKIE_SECURE === "true" || process.env.COOKIE_SECURE === "1") return true;
+  return process.env.NODE_ENV === "production";
 }
 
 export function signToken(data: object, name: string, maxAgeSec: number) {
@@ -48,7 +48,8 @@ async function setCookie(name: string, value: string, maxAge: number) {
   jar.set(name, value, {
     httpOnly: true,
     secure: cookieSecure(),
-    sameSite: cookieSecure() ? "none" : "lax",
+    // First-party app cookies must be Lax — SameSite=None broke session restore after login.
+    sameSite: "lax",
     path: "/",
     maxAge,
   });

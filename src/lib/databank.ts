@@ -1,6 +1,5 @@
-import { readFileSync } from "node:fs";
-import { join } from "node:path";
 import { marked } from "marked";
+import { DATABANK_RAW } from "@/lib/databank.raw";
 
 let cachedHtml: string | null = null;
 let cachedToc: { id: string; label: string; level: 1 | 2 }[] | null = null;
@@ -45,8 +44,9 @@ function decorateHeadings(html: string) {
   return { html: out, toc };
 }
 
+/** Bundled source — never depends on filesystem at runtime (Vercel-safe). */
 export function getDataBankRaw(): string {
-  return readFileSync(join(process.cwd(), "content", "databank.md"), "utf8");
+  return DATABANK_RAW;
 }
 
 export function getDataBankHtml(): string {

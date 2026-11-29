@@ -34,7 +34,10 @@ export function InvestorLoginForm() {
           setError(null);
           const res = await investorLogin(fd);
           if (!res.ok) setError(res.error);
-          else router.refresh();
+          else {
+            router.replace("/investors");
+            router.refresh();
+          }
         });
       }}
     >

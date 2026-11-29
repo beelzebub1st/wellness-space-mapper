@@ -8,6 +8,9 @@ const nextConfig: NextConfig = {
   images: {
     remotePatterns: [],
   },
+  outputFileTracingIncludes: {
+    "/*": ["./content/**/*"],
+  },
   experimental: {
     serverActions: {
       bodySizeLimit: "16mb",

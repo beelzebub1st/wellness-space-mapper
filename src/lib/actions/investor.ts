@@ -21,7 +21,8 @@ async function requireInvestor() {
   if (!session.unlocked || !session.accountId) return null;
   if (isDemoMode()) {
     const acct = demo.getAccount(session.accountId);
-    if (!acct?.active) return null;
+    // Cold serverless instances recreate memory; signed session is enough for demo.
+    if (acct && !acct.active) return null;
     return { db: null as ReturnType<typeof getSupabaseAdmin> | null, accountId: session.accountId, session, demo: true as const };
   }
   const db = getSupabaseAdmin();
@@ -68,7 +69,11 @@ export async function investorLogin(formData: FormData) {
     demo.touchSignIn(acct.id);
     demo.addActivity(acct.id, "login", "Investor Data Room sign-in");
     demo.addActivity(acct.id, "portal_opened", "");
+    revalidatePath("/");
     revalidatePath("/investors");
+    revalidatePath("/joa");
+    revalidatePath("/kian");
+    revalidatePath("/login");
     return { ok: true as const };
   }
 
@@ -106,7 +111,11 @@ export async function investorLogin(formData: FormData) {
   } catch (e) {
     console.error("investor log insert failed", e);
   }
+  revalidatePath("/");
   revalidatePath("/investors");
+  revalidatePath("/joa");
+  revalidatePath("/kian");
+  revalidatePath("/login");
   return { ok: true as const };
 }
 
@@ -129,7 +138,11 @@ export async function investorLogout() {
     }
   }
   await clearInvestorSession();
+  revalidatePath("/");
   revalidatePath("/investors");
+  revalidatePath("/joa");
+  revalidatePath("/kian");
+  revalidatePath("/login");
   return { ok: true as const };
 }
 
@@ -139,11 +152,12 @@ export async function getDataBankState() {
 
   if (isDemoMode()) {
     const acct = demo.getAccount(session.accountId);
-    if (!acct?.active) return { unlocked: false as const };
-    demo.addActivity(session.accountId, "data_bank_viewed", "");
+    // Serverless cold starts recreate the in-memory store; trust a valid signed session.
+    if (acct && !acct.active) return { unlocked: false as const };
+    if (acct) demo.addActivity(session.accountId, "data_bank_viewed", "");
     return {
       unlocked: true as const,
-      name: acct.name ?? session.name ?? "",
+      name: acct?.name ?? session.name ?? "Investor",
       html: getDataBankHtml(),
       toc: getDataBankToc(),
     };

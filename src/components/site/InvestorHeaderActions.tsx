@@ -38,6 +38,7 @@ export function InvestorHeaderActions({ name }: { name: string }) {
         onClick={() => {
           start(async () => {
             await investorLogout();
+            router.replace("/login");
             router.refresh();
           });
         }}

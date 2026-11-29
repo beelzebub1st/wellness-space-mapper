@@ -2,6 +2,7 @@ import { AtelierHero } from "@/components/facility/AtelierHero";
 import { FacilityWing } from "@/components/facility/FacilityWing";
 import { SiteChrome } from "@/components/site/SiteChrome";
 import { KianServices } from "@/components/KianServices";
+import { getSiteInvestorName } from "@/lib/auth/site-session";
 import { bathroomFemale, bathroomMale, kianCopy, officeRoom, treatmentRoom } from "@/data/kian";
 import kianTreatment from "@/assets/kian-treatment.jpg";
 
@@ -10,11 +11,12 @@ export const metadata = {
   description: kianCopy.description,
 };
 
-export default function KianPage() {
+export default async function KianPage() {
   const rooms = [treatmentRoom, officeRoom, bathroomMale, bathroomFemale];
+  const investorName = await getSiteInvestorName();
 
   return (
-    <SiteChrome active="/kian">
+    <SiteChrome active="/kian" investorName={investorName}>
       <AtelierHero
         image={kianTreatment}
         brand={kianCopy.brand}

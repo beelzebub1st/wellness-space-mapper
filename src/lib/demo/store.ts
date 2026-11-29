@@ -163,9 +163,15 @@ function store(): DemoState {
 }
 
 export function isDemoMode() {
-  if (process.env.DEMO_MODE === "true") return true;
-  if (process.env.DEMO_MODE === "false") return false;
-  return !process.env.SUPABASE_URL || !process.env.SUPABASE_SERVICE_ROLE_KEY;
+  const flag = String(process.env.DEMO_MODE ?? "")
+    .trim()
+    .toLowerCase();
+  if (flag === "true" || flag === "1" || flag === "yes") return true;
+  if (flag === "false" || flag === "0" || flag === "no") return false;
+  // No DB credentials → always demo (safe for Vercel preview).
+  const url = String(process.env.SUPABASE_URL ?? "").trim();
+  const key = String(process.env.SUPABASE_SERVICE_ROLE_KEY ?? "").trim();
+  return !url || !key;
 }
 
 export const demo = {
