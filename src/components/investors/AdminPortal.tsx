@@ -120,7 +120,7 @@ export function AdminDashboard({ data }: { data: Bundle }) {
 
       <section>
         <h2 className="font-display text-2xl text-[color:var(--stone)]">
-          Data Bank questions
+          Data Room questions
           {pendingQs.length > 0 ? (
             <span className="ml-3 text-base text-[color:var(--brass)]">{pendingQs.length} pending</span>
           ) : null}

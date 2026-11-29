@@ -39,7 +39,7 @@ export default async function InvestorsPage() {
                 Investor Data Room
               </h1>
               <p className="mt-2 max-w-xl text-sm leading-relaxed text-[color:var(--mist)]">
-                Diligence workspace — Data Bank, funding, Q&A, inbox, and meetings.
+                Diligence workspace — Data Room, funding, Q&A, inbox, and meetings.
               </p>
             </div>
           </section>
@@ -96,7 +96,7 @@ async function Unlocked({
           <AskPanel questions={questions} />
           <section id="investment-data-bank" className="scroll-mt-28">
             <div className="mb-4 flex flex-wrap items-end justify-between gap-3">
-              <h2 className="portal-heading">Investment Data Bank</h2>
+              <h2 className="portal-heading">Investment Data Room</h2>
               <a
                 href="/investors/databank.pdf"
                 className="text-[0.65rem] font-semibold tracking-[0.14em] text-[color:var(--brass)] uppercase underline-offset-4 hover:underline"

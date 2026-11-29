@@ -33,7 +33,7 @@ export function InvestorHeaderActions({
             href="#investment-data-bank"
             className="hidden rounded-sm px-2.5 py-1.5 text-[0.62rem] font-semibold tracking-[0.14em] text-[color:var(--mist)] uppercase transition-colors hover:text-[color:var(--stone)] xl:inline"
           >
-            Data Bank
+            Data Room
           </a>
           <a
             href="/investors/databank.pdf"

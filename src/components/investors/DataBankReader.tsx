@@ -13,7 +13,7 @@ export function DataBankReader({
 
   return (
     <div className="databank-shell">
-      <aside className="databank-toc" aria-label="Data Bank sections">
+      <aside className="databank-toc" aria-label="Data Room sections">
         <p className="type-meta text-[color:var(--brass)]">Contents</p>
         <nav className="mt-4 space-y-1.5">
           {nav.map((item) => (

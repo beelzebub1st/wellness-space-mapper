@@ -20,7 +20,7 @@ export default async function AdminLogPage() {
             Investor accounts & sign-in log
           </h1>
           <p className="mt-3 max-w-2xl text-sm text-[color:var(--mist)]">
-            Answer Data Bank questions, manage accounts, funding, meetings, messages, downloads, and full activity.
+            Answer Data Room questions, manage accounts, funding, meetings, messages, downloads, and full activity.
           </p>
         </div>
       </section>

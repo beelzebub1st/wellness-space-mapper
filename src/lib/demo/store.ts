@@ -132,7 +132,7 @@ function createInitial(): DemoState {
     documents: [
       {
         id: "demo-doc-databank",
-        title: "Investment Data Bank",
+        title: "Investment Data Room",
         description: "Complete confidential brief (PDF download in portal)",
         file_name: "Wellness-Tech-Investment-Data-Bank.pdf",
         size_bytes: 0,

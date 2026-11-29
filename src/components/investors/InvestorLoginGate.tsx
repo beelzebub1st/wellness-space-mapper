@@ -5,7 +5,7 @@ import { InvestorLoginForm } from "@/components/investors/InvestorPortal";
 
 const inside = [
   {
-    title: "Confidential Data Bank",
+    title: "Confidential Data Room",
     note: "Full diligence materials, facility economics, and market narrative — rendered for authorized review.",
   },
   {
@@ -13,7 +13,7 @@ const inside = [
     note: "Live raise progress, investor count, and capital milestones in one operating view.",
   },
   {
-    title: "Ask the Data Bank",
+    title: "Ask the Data Room",
     note: "Send diligence questions to the Wellness Tech team — answers appear in your session once reviewed.",
   },
   {
@@ -38,7 +38,7 @@ export function InvestorLoginGate() {
             Investor Data Room
           </h1>
           <p className="type-lead mt-5 text-[color:var(--mist)]">
-            Second sign-in for authorized investors — Data Bank, funding, Q&A, and direct access to the Wellness Tech
+            Second sign-in for authorized investors — Data Room, funding, Q&A, and direct access to the Wellness Tech
             team.
           </p>
 

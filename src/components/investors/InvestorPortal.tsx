@@ -69,7 +69,7 @@ export function InvestorLoginForm() {
       </div>
       {error && <p className="text-sm text-[color:var(--signal)]">{error}</p>}
       <button className={`${btn} w-full`} disabled={pending}>
-        {pending ? "Verifying…" : "View Data Bank"}
+        {pending ? "Verifying…" : "View Data Room"}
       </button>
     </form>
   );
@@ -312,7 +312,7 @@ export function AskPanel({ questions }: { questions: InvestorQuestion[] }) {
     <section id="ask-data-bank" className="portal-panel scroll-mt-28">
       <div className="flex flex-wrap items-end justify-between gap-3">
         <div>
-          <h2 className="portal-heading">Ask the Data Bank</h2>
+          <h2 className="portal-heading">Ask the Data Room</h2>
           <p className="mt-1 max-w-2xl text-sm text-[color:var(--mist)]">
             Questions go to the Wellness Tech team. Answers appear here once an admin replies.
           </p>
@@ -387,17 +387,17 @@ export function DocumentsPanel({
         <div>
           <h2 className="portal-heading">Shared documents</h2>
           <p className="mt-1 text-sm text-[color:var(--mist)]">
-            Diligence files released by Wellness Tech. The full Data Bank is always available as PDF.
+            Diligence files released by Wellness Tech. The full Data Room brief is always available as PDF.
           </p>
         </div>
         <a href="/investors/databank.pdf" className={`${btn} inline-flex`}>
-          Download Data Bank PDF
+          Download Data Room PDF
         </a>
       </div>
       <ul className="mt-5 divide-y divide-[color:var(--brass)]/15 border-t border-[color:var(--brass)]/15">
         <li className="flex flex-wrap items-center justify-between gap-3 py-3.5">
           <div>
-            <p className="text-sm font-medium text-[color:var(--stone)]">Investment Data Bank</p>
+            <p className="text-sm font-medium text-[color:var(--stone)]">Investment Data Room</p>
             <p className="mt-0.5 text-xs text-[color:var(--mist)]">Complete confidential brief · PDF</p>
           </div>
           <a
