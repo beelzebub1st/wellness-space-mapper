@@ -1,0 +1,10 @@
+CREATE TABLE public.investor_documents (id uuid PRIMARY KEY DEFAULT gen_random_uuid(), title text NOT NULL, description text NOT NULL DEFAULT '', path text NOT NULL, file_name text NOT NULL, size_bytes bigint NOT NULL DEFAULT 0, created_at timestamptz NOT NULL DEFAULT now());
+GRANT ALL ON public.investor_documents TO service_role;
+ALTER TABLE public.investor_documents ENABLE ROW LEVEL SECURITY;
+CREATE TABLE public.investor_funding (id int PRIMARY KEY DEFAULT 1 CHECK (id = 1), goal numeric NOT NULL DEFAULT 3000000, raised numeric NOT NULL DEFAULT 0, investor_count int NOT NULL DEFAULT 0, updated_at timestamptz NOT NULL DEFAULT now());
+GRANT ALL ON public.investor_funding TO service_role;
+ALTER TABLE public.investor_funding ENABLE ROW LEVEL SECURITY;
+INSERT INTO public.investor_funding (id, goal, raised, investor_count) VALUES (1, 3000000, 1250000, 8);
+CREATE TABLE public.investor_messages (id uuid PRIMARY KEY DEFAULT gen_random_uuid(), account_id uuid REFERENCES public.investor_accounts(id) ON DELETE SET NULL, name text NOT NULL, email text NOT NULL, subject text NOT NULL, message text NOT NULL, created_at timestamptz NOT NULL DEFAULT now());
+GRANT ALL ON public.investor_messages TO service_role;
+ALTER TABLE public.investor_messages ENABLE ROW LEVEL SECURITY;

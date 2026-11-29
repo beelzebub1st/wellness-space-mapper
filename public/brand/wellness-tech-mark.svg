@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 130 122.42" role="img" aria-label="Wellness Tech">
+  <path fill="none" stroke="#C9A96E" stroke-width="9" d="m75.5,5.21l48,28v56l-48,28-48-28v-56L75.5,5.21Z"/>
+  <circle fill="#C9A96E" cx="5.5" cy="61.21" r="5.5"/>
+  <path fill="none" stroke="#C9A96E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="m5.5,61.21h36l10-28,10,60,10-52,10,40,10-20h20"/>
+</svg>

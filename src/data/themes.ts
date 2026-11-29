@@ -1,0 +1,116 @@
+import type { ThemeStyle } from "./types";
+
+export const roomThemes: Record<string, ThemeStyle> = {
+  gold: {
+    border: "border-[color:var(--wt-gold)]/50",
+    tint: "from-[color:var(--wt-gold)]/20",
+    label: "text-[#5A4A2A]",
+    bg: "bg-[color:var(--wt-cream)]",
+    kicker: "text-[#8B7340]",
+    device: "text-[#7A6A4A]",
+  },
+  teal: {
+    border: "border-[color:var(--wt-aurora)]/55",
+    tint: "from-[color:var(--wt-aurora)]/25",
+    label: "text-[#1F3A50]",
+    bg: "bg-[#EEF4F9]",
+    kicker: "text-[#3E6A88]",
+    device: "text-[#4E7A98]",
+  },
+  mauve: {
+    border: "border-[color:var(--wt-purple)]/55",
+    tint: "from-[color:var(--wt-purple)]/25",
+    label: "text-[#3A2E5A]",
+    bg: "bg-[#F3F0F9]",
+    kicker: "text-[#6A5A98]",
+    device: "text-[#7A6AA8]",
+  },
+  ember: {
+    border: "border-[color:var(--wt-gold)]/50",
+    tint: "from-[color:var(--wt-gold)]/20",
+    label: "text-[#5A4A2A]",
+    bg: "bg-[color:var(--wt-cream)]",
+    kicker: "text-[#8B7340]",
+    device: "text-[#7A6A4A]",
+  },
+  azure: {
+    border: "border-[color:var(--wt-aurora)]/55",
+    tint: "from-[color:var(--wt-aurora)]/25",
+    label: "text-[#1F3A50]",
+    bg: "bg-[#EEF4F9]",
+    kicker: "text-[#3E6A88]",
+    device: "text-[#4E7A98]",
+  },
+  ice: {
+    border: "border-[color:var(--wt-aurora)]/50",
+    tint: "from-[color:var(--wt-aurora)]/20",
+    label: "text-[#1F3A50]",
+    bg: "bg-[#F4F9FC]",
+    kicker: "text-[#3E6A88]",
+    device: "text-[#4E7A98]",
+  },
+  olive: {
+    border: "border-[color:var(--wt-gold)]/45",
+    tint: "from-[color:var(--wt-gold)]/15",
+    label: "text-[#5A4A2A]",
+    bg: "bg-[color:var(--wt-white)]",
+    kicker: "text-[#8B7340]",
+    device: "text-[#7A6A4A]",
+  },
+  blush: {
+    border: "border-[color:var(--wt-purple)]/50",
+    tint: "from-[color:var(--wt-purple)]/20",
+    label: "text-[#3A2E5A]",
+    bg: "bg-[#F5F2FA]",
+    kicker: "text-[#6A5A98]",
+    device: "text-[#7A6AA8]",
+  },
+  sage: {
+    border: "border-[color:var(--wt-aurora)]/45",
+    tint: "from-[color:var(--wt-aurora)]/20",
+    label: "text-[#1F3A50]",
+    bg: "bg-[#EEF4F9]",
+    kicker: "text-[#3E6A88]",
+    device: "text-[#4E7A98]",
+  },
+  fitness: {
+    border: "border-[color:var(--wt-gold)]/55",
+    tint: "from-[color:var(--wt-ocean)]/80",
+    label: "text-[color:var(--wt-white)]",
+    bg: "bg-gradient-to-br from-[color:var(--wt-ocean)] to-[color:var(--wt-ink)]",
+    kicker: "text-[color:var(--wt-gold)]",
+    device: "text-[#8FB8D4]",
+  },
+  male: {
+    border: "border-[color:var(--wt-gold)]/50",
+    tint: "from-[color:var(--wt-ocean)]/80",
+    label: "text-[color:var(--wt-white)]",
+    bg: "bg-gradient-to-br from-[color:var(--wt-ocean)] to-[color:var(--wt-ink)]",
+    kicker: "text-[color:var(--wt-gold)]",
+    device: "text-[#8FB8D4]",
+  },
+  female: {
+    border: "border-[color:var(--wt-tiffany)]/55",
+    tint: "from-[color:var(--wt-tiffany)]/25",
+    label: "text-[#1F5A55]",
+    bg: "bg-[#FAF7F0]",
+    kicker: "text-[#4A9A92]",
+    device: "text-[#5AABA2]",
+  },
+};
+
+export const brandPillars = [
+  "Longevity",
+  "Performance",
+  "Rejuvenation",
+  "Prevention",
+  "Total Wellness",
+] as const;
+
+export const brandPalette = [
+  { color: "#0F2A3D", name: "Deep Ocean Teal", meaning: "Trust · Healing · Vitality" },
+  { color: "#7BA8C9", name: "Aurora Blue", meaning: "Innovation · Technology · Clarity" },
+  { color: "#8B7BB8", name: "Longevity Purple", meaning: "Wellness · Renewal · Transformation" },
+  { color: "#C9A96E", name: "Radiant Gold", meaning: "Excellence · Premium Care · Energy" },
+  { color: "#FAFAFA", name: "Pure White", meaning: "Purity · Balance · Confidence" },
+] as const;

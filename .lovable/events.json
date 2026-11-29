@@ -1,0 +1,169 @@
+{
+  "schema_version": 1,
+  "events": {
+    "project.investor_access_changed": {
+      "event_schema_version": 1,
+      "description": "The admin revoked or restored an investor's access.",
+      "privacy": {
+        "contains_pii": false,
+        "purpose": "product_analytics"
+      },
+      "properties_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "action"
+        ],
+        "properties": {
+          "action": {
+            "type": "string",
+            "enum": [
+              "revoked",
+              "restored"
+            ]
+          }
+        }
+      }
+    },
+    "project.investor_account_created": {
+      "event_schema_version": 1,
+      "description": "The admin successfully created a new investor account.",
+      "privacy": {
+        "contains_pii": false,
+        "purpose": "product_analytics"
+      },
+      "properties_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {}
+      }
+    },
+    "project.investor_data_bank_accessed": {
+      "event_schema_version": 1,
+      "description": "An investor signed in successfully and gained access to the Investment Data Bank.",
+      "privacy": {
+        "contains_pii": false,
+        "purpose": "product_analytics"
+      },
+      "properties_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {}
+      }
+    },
+    "project.investor_password_reset": {
+      "event_schema_version": 1,
+      "description": "The admin successfully set a new password for an investor account.",
+      "privacy": {
+        "contains_pii": false,
+        "purpose": "product_analytics"
+      },
+      "properties_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {}
+      }
+    },
+    "project.investor_question_asked": {
+      "event_schema_version": 1,
+      "description": "An investor asked the Data Bank assistant a question; result says whether it was answered.",
+      "privacy": {
+        "contains_pii": false,
+        "purpose": "product_analytics"
+      },
+      "properties_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "result"
+        ],
+        "properties": {
+          "result": {
+            "type": "string",
+            "enum": [
+              "answered",
+              "failed"
+            ]
+          }
+        }
+      }
+    },
+    "project.investor_sign_in_attempted": {
+      "event_schema_version": 2,
+      "description": "An investor submitted the Data Bank sign-in form; result says whether it worked or why it failed (including revoked access).",
+      "privacy": {
+        "contains_pii": false,
+        "purpose": "product_analytics"
+      },
+      "properties_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "result"
+        ],
+        "properties": {
+          "result": {
+            "type": "string",
+            "enum": [
+              "success",
+              "wrong_password",
+              "invalid_details",
+              "not_configured",
+              "revoked"
+            ]
+          }
+        }
+      }
+    },
+    "project.investor_signed_out": {
+      "event_schema_version": 1,
+      "description": "An investor clicked Sign out on the Data Bank page.",
+      "privacy": {
+        "contains_pii": false,
+        "purpose": "product_analytics"
+      },
+      "properties_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {}
+      }
+    },
+    "project.investor_document_downloaded": {
+      "event_schema_version": 1,
+      "description": "A signed-in investor downloaded a portal document.",
+      "privacy": {
+        "contains_pii": false,
+        "purpose": "product_analytics"
+      },
+      "properties_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {}
+      }
+    },
+    "project.investor_message_sent": {
+      "event_schema_version": 1,
+      "description": "A signed-in investor submitted the contact form.",
+      "privacy": {
+        "contains_pii": false,
+        "purpose": "product_analytics"
+      },
+      "properties_schema": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "result"
+        ],
+        "properties": {
+          "result": {
+            "type": "string",
+            "enum": [
+              "sent",
+              "failed"
+            ]
+          }
+        }
+      }
+    }
+  }
+}

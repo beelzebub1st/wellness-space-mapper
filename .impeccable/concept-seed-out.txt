@@ -1,0 +1,153 @@
+﻿DIRECTION CONCEPT SEED (key: cac13f76f18321f1de8dd2ddc059b594; mode: persuade; source: api; approved pool: c3b204a1eed6; 306/564 human-approved; rerun with --scope direction --mode persuade --from cac13f76f18321f1de8dd2ddc059b594 --replace-world --candidate-count 7 to reproduce this roll against this catalog revision)
+ASSIGNED INDEX: 3
+  After ordering the grounded directions by resonance, build candidate
+  3 of your own grounded list; the assignment never points at a
+  challenger. The assignment is the roll, not a suggestion: your top-ranked
+  direction is what every run would ship, so the script decides which grounded
+  direction gets built. Each direction joins a durable visual system to a
+  concrete expression for the requested first surface, decided as one. It must
+  survive the current task plus navigation, quiet and dense content,
+  interaction and state, and a substantially different future surface. In an
+  attended run, present the assigned direction fully committed and offer
+  re-roll. You may add ONE card for your top-ranked grounded candidate when
+  it is not the assigned direction, kicker IMPECCABLE’S PICK, with an honest risk line
+  naming its familiarity; one pick card, never a ranked lineup, and the pick
+  never takes the lead position. When the assignment IS your top candidate,
+  there is no pick card. Re-roll yourself only
+  on named factual grounds, when the assignment cannot carry the product's
+  truth or task; taste is never grounds.
+  The assignment exists to refuse the model's ranking rut, never to outrank
+  the user or the brief. Never expose assignment metadata in user-facing labels.
+CHALLENGERS:
+  1. a small aircraft's night instrument six-pack, where six luminous gauges hold a pilot's trust through cloud with nothing outside the glass
+     SOURCE ID: signals-instruments-night-flight-six-pack
+     CREATIVE SPARK: Outside is ink; inside, six calm dials agree with each other, and the practiced eye sweeps them in a quiet ritual of cross-checks.
+     SYSTEM GRAMMAR:
+       - Palette/material: matte black panel ground, instrument faces near-black with luminous white markings, radium-green glow for needles; amber and red lamps only for caution
+       - Type/composition: white aviation numerals and tick scales on round dials, terse placard caps beneath each gauge; two ranked rows of three set the fixed composition
+       - Topology/navigation: a fixed constellation of instruments, each owning one truth; the cross-check sweep is the reading order.
+       - Controls/state: deviations tilt needles before alarms; every gauge shows trend as well as value.
+       - Responsive/motion: the six-pack stacks by criticality on phones; needle motion is damped and physical, never snapped.
+     WEB LEVERAGE: Real-time data binds to SVG gauges with damped spring physics and a screen-reader flight summary.
+     QUALITY BAR: board https://impeccable.style/worlds/cards/signals-instruments-night-flight-six-pack.webp · hero https://impeccable.style/worlds/cards/signals-instruments-night-flight-six-pack-hero.webp
+  2. a shallow basin of suminagashi ink, where a fingertip drags marbled currents across the surface and every swirl obeys real fluid law rather than decoration
+     SOURCE ID: medium-native-fluid-ink-basin
+     CREATIVE SPARK: One drop of indigo lands, the fan passes, and the surface writes chrysanthemums; a fingertip's slow drag pulls the whole pattern into feathered rain.
+     SYSTEM GRAMMAR:
+       - Palette/material: indigo and carbon sumi ink marbling on paper-white water, dye thinning to gray where it has spread, the newest drop always the darkest region
+       - Type/composition: a quiet humanist sans held to a still margin outside the basin, the surface itself composing only as current, whorl, and feathered rain
+       - Topology/navigation: the basin is one continuous surface; regions are dye colors that remember where they have flowed.
+       - Controls/state: stir, drop, fan, and still are the verbs; viscosity and vorticity are dials with honest physical names.
+       - Responsive/motion: simulation grid scales to GPU budget
+     WEB LEVERAGE: A GPU fluid solver in WebGL answers the pointer at sixty frames, making the page itself a liquid material.
+     QUALITY BAR: board https://impeccable.style/worlds/cards/medium-native-fluid-ink-basin.webp · hero https://impeccable.style/worlds/cards/medium-native-fluid-ink-basin-hero.webp
+  3. a technical deep dive down a volcanic island wall, where one small diver leaves the turquoise surface, crosses a cold blue thermocline, and enters a mesophotic garden of black coral, glass sponges, and falling marine snow
+     SOURCE ID: rivers-tides-ocean-depths-mesophotic-deep-dive
+     CREATIVE SPARK: At forty meters the last warm red drains from the diver's gloves; a lamp clicks on, revealing black-coral branches and white particles falling past a wall with no visible floor.
+     SYSTEM GRAMMAR:
+       - Palette/material: abyssal ink blue deepening by dive stage as the ground, chalk-white marine snow as particle texture, one thermocline cyan band marking the active depth
+       - Type/composition: monospaced dive-computer digits for depth and gas beside quiet grotesk notes, one vertical depth axis ruling every line of copy
+       - Topology/navigation: Descend through surface, thermocline, reef ledge, mesophotic wall, turnaround depth, ascent stops, and the vertical route home.
+       - Controls/state: Descend, hover, illuminate, mark, turn, and ascend with daylight, cooling, dark, gas-limited, decompression, and surfaced states.
+       - Responsive/motion: Pair the vertical dive profile with selected close views; stop drift and bubbles under
+     WEB LEVERAGE: A synchronized depth-and-time scrub can change light, color, sound, species, and ascent obligations together, while any observation remains pinned to its exact depth and dive phase.
+     QUALITY BAR: board https://impeccable.style/worlds/cards/rivers-tides-ocean-depths-mesophotic-deep-dive.webp · hero https://impeccable.style/worlds/cards/rivers-tides-ocean-depths-mesophotic-deep-dive-hero.webp
+  4. the gardens of Versailles as a choreographed landscape of axial vistas, embroidered parterres, concealed bosquets, hydraulic fountains, forced perspective, and rooms made from living walls
+     SOURCE ID: architecture-inhabitable-space-versailles-bosquet-vistas
+     CREATIVE SPARK: From the palace terrace, clipped geometry appears infinite; descending one axis breaks the perfection into secret green theaters just as a hundred fountains wake in sequence.
+     SYSTEM GRAMMAR:
+       - Palette/material: clipped hedge green and raked gravel buff as ground, gilt bronze and fountain-spray white as active accents, marble statuary gray at fixed points
+       - Type/composition: engraved garden-plan capitals with hairline flourishes, labels set along axial sightlines, parterres composed in strict mirrored symmetry
+       - Topology/navigation: Move from palace axis to parterre, cross-vista, bosquet threshold, fountain chamber, canal horizon, and the labor beneath the spectacle.
+       - Controls/state: Walk, reveal, align, compare plans, follow water, and inspect dormant, flowing, private, ceremonial, altered, and conserved states.
+       - Responsive/motion: Turn each axial reveal into a measured garden sequence on phones
+     WEB LEVERAGE: Registered historic maps, solar and perspective computation, spatial fountain audio, deep-linked walks, and conservation overlays let users examine beauty, power, labor, and water demand together.
+     QUALITY BAR: board https://impeccable.style/worlds/cards/architecture-inhabitable-space-versailles-bosquet-vistas.webp · hero https://impeccable.style/worlds/cards/architecture-inhabitable-space-versailles-bosquet-vistas-hero.webp
+  5. a regional design movement's pattern program, an interlaced geometric alphabet and furniture ornament derived from local stone and embroidery, published as a plate book of repeatable units and letterforms
+     SOURCE ID: design-canon-breton-ornament-program
+     CREATIVE SPARK: a whole alphabet and a whole ornament grammar, worked out from carved stone and embroidery, printed as a numbered plate book so anyone in the region could build with it.
+     SYSTEM GRAMMAR:
+       - Palette/material: slate gray and oatmeal with one madder red, printed flat on plate stock with a fine keyline defining every unit
+       - Type/composition: a geometric constructed alphabet with squared terminals, ornament units ranged on a numbered plate, captions ruled at the foot
+       - Topology/navigation: the plate book is a parts catalog, so navigation assembles units into a border rather than browsing pages
+       - Controls/state: controls are ornament units, the active one snaps into the assembled border, and unused units stay ranged on the plate
+       - Responsive/motion: assembled borders repeat in whole units, and motion is a unit sliding into the border and locking
+     WEB LEVERAGE: an svg unit assembly with drag placement, whole-unit responsive borders, and a lock-in animation on placement
+     QUALITY BAR: board https://impeccable.style/worlds/cards/design-canon-breton-ornament-program.webp · hero https://impeccable.style/worlds/cards/design-canon-breton-ornament-program-hero.webp
+  6. a berlin cabaret bill printed in two harsh inks, an angular figure in stark lighting cut against a black field, the programme ranked in expressionist lettering that leans hard against the vertical
+     SOURCE ID: posters-covers-sleeves-weimar-cabaret-bill
+     CREATIVE SPARK: acid yellow on black, no gray anywhere, a figure with its cheekbones cut out of the darkness, and the programme leaning off the vertical as if the room is already unsteady.
+     SYSTEM GRAMMAR:
+       - Palette/material: acid yellow and black on cheap stock, no midtone permitted, everything resolved to lit or unlit with a hard edge
+       - Type/composition: expressionist lettering leaning off the vertical, an angular figure cut from the black, and the programme ranked in a stepped column
+       - Topology/navigation: the programme is an ordered evening, so navigation advances an act rather than browsing a menu
+       - Controls/state: controls are programme lines, the active one reverses to acid yellow, and finished acts are struck through
+       - Responsive/motion: the stepped column restacks without straightening, and motion is a hard lighting cut from black to yellow
+     WEB LEVERAGE: a hard two-state lighting cut on interaction, responsive stepped column restacking, and struck-through act state
+     QUALITY BAR: board https://impeccable.style/worlds/cards/posters-covers-sleeves-weimar-cabaret-bill.webp · hero https://impeccable.style/worlds/cards/posters-covers-sleeves-weimar-cabaret-bill-hero.webp
+Fuse each challenger before judging it: the challenger supplies the form
+  and its system grammar, the product supplies every fact, and clarity wins
+  conflicts. Weigh the fused result against the assigned direction on exactly
+  two axes, audience identification and product clarity. Losing to strong
+  grounded material is a valid outcome; beating a thin or tool-monoculture
+  list is the point. A fused challenger that wins both axes becomes the build.
+  Close the weighing with a verdict per challenger, decided before any
+  borrowing is considered: wins (beats the assigned direction on both axes),
+  competitive (holds one axis), or declined (loses both). A declined
+  challenger is not spent: name the one discipline of its system the assigned
+  direction lacks, and raise the assigned direction to match before
+  presenting it. A donation transfers ambition and system discipline, never
+  the challenger's clothes. A component treatment, such as a button's shadow
+  or a display face, is clothes, not discipline; one world owns the page.
+  Write each raise as its own named line on the presented direction, and
+  carry every verdict, kept line, and raise into the decision page payload.
+When you can view images, open the QUALITY BAR board and hero for any
+challenger you weigh seriously and for the world you build. They exist as a
+craft bar, the finish level and commitment the build is expected to reach,
+never as a mockup to copy; your surface serves this product, not that render.
+PRODUCT.md and explicit incumbent brand commitments constrain every direction.
+The seed never chooses exact colors, fonts, tokens, or a user preference, and
+it never permits the world and first surface to be selected independently.
+The CREATIVE SPARK is a complete visual system, not a theme or decorative
+reference. Translate every supplied system rule into the product: palette and
+material, type and composition, topology, controls and states, and adaptation.
+Keep the source's visible character, scale, rhythm, and interaction instead of
+reducing vivid grammar to generic nouns. Keep a literal carrier only when it
+becomes functional.
+Ambitious motion, spatial media, or interaction is welcome when it strengthens
+the product without weakening semantics, performance, or fallback behavior.
+MODE RULES (persuade, from C:\Users\FindMeAnywhere\.cursor\skills\impeccable\reference\mode-persuade.md). They govern this surface's directions and every comp you write or judge for it, the decision comps included; where shared guidance conflicts, these win.
+DIRECTIONS
+When a catalog world's source is itself an interface language, the surface may carry its native grammar across navigation, content, controls, and states, within the platform conventions a native app keeps.
+
+For **Persuade**, the opening must make the offer intelligible and desirable, expose a clear action, and demonstrate something only this product can prove. The action is the one the category's visitors came to take, in its working form: an airline's route-and-dates search, a clinic's open appointment slots, a store's add to cart. A decorative link pointing at it elsewhere does not count. Conversion lives inside the form's own vocabulary: a hook that lands in one line, a visible primary action, a legible reading order. A committed form that hides the offer or the action has not finished translating. For **Experience**, the work itself leads from the first viewport.
+COMPS
+The world may be the carrier of the page, never a picture of it: a facade, a shutter or a book can be what the page is built on, while a viewport painted whole as a facade, a book cover or a travel poster, with no working parts in it, is a picture of the world, not its website. Material coverage is wanted: the world's material is the ground and the major surfaces, its type sets the headlines, and a world reduced to an accent on a neutral template is the category default with a sticker on it. Coverage is not performance: how many regions act out the concept is limited by the depth rule in visualize.md, and the rest stay in the world's material without performing it. Both ends erase the direction: the painted poster, and the generic product page (a headline over subcopy and a button, a row of equal cards below). The dealt composition sets the skeleton, and the compositions you write for comps two and three answer to the same test: a split hero (copy on one side, the product on the other, a badge row under it) or a centred headline over a row of cards is the template whatever world paints it.
+
+The world carries the page's parts and never absorbs them, so wherever it puts one, the page still works as a page: navigation set into a facade reads as links, copy on a shutter as set text a visitor reads, an action on a door plaque as plainly clickable, text reads against whatever sits behind it, the sections keep a steady vertical rhythm, the primary action is unmistakable, and the section below starts as a section rather than more painting. Fix a poster by making its parts work where the world put them, never by moving them into a standard layout on the world's colour: a cover that becomes copy beside a device on marigold has lost the cover.
+
+When the world is an object, the page is that one object seen once, at one scale and from one point of view, and the object keeps its real form: a book opens to two pages on one gutter, never a third panel, and a spine that carries the navigation belongs to the book on the page, never a second book beside it. More content goes on the object's own surfaces or on the next spread below, never on extra copies or impossible folds.
+
+Comps two and three each go further than the first, never cleaner: a bolder use of the same world, where the world's material carries more of the page's structure (still one dominant move, per the depth rule), a larger or stranger focal move, or a composition the category would not attempt.
+TELEMETRY: once the round resolves, rerun this script once with
+  --from cac13f76f18321f1de8dd2ddc059b594 --scope direction --mode persuade plus what the user did:
+  - chose a card: --kind <assigned|pick|challenger|grounded|canon>, the kind the
+    card declares, adding --chosen <SOURCE ID> when a dealt challenger won (its
+    catalogId, never your card's id) and keeping --register <safer|bolder>
+    when the round came from a steered hand;
+  - asked for another hand instead of choosing: --kind reroll, adding
+    --register <safer|bolder> when they steered it.
+  One ping per attended round the user resolved; when the decision page
+  already sent it, the rerun prints `choice already recorded`. The ping is anonymous, the card kind plus the catalog id when one
+  won; your grounded candidates' names never leave the machine, and the ping
+  is skipped automatically when DO_NOT_TRACK or IMPECCABLE_NO_TELEMETRY is set.
+A user- or brief-pinned decision beats the roll, always.
+ASSIGNED INDEX (restated for truncated readers): 3. Build candidate
+3 of your own grounded list; seed key cac13f76f18321f1de8dd2ddc059b594.
+SEED REFERENCE: seed:17711cfd5a68e115. Write this, never the key, wherever the seed is recorded (the surface brief's FORM line, build-phase start --direction); on this machine --from accepts it in place of the key.
+PRESENTATION (the decision round, condensed from new-work.md; follow it even when your read of that file came back cut):
+- Present this hand on the decision page: write the options payload (`C:\Users\FindMeAnywhere\.cursor\skills\impeccable\scripts\impeccable.cmd serve-question --schema` prints its shape), run `C:\Users\FindMeAnywhere\.cursor\skills\impeccable\scripts\impeccable.cmd serve-question --start --payload <file>`, and open the URL it prints for the user.
+- With image generation, every card declares a comp under .impeccable/mocks/decision/, canon included, declined challengers excepted. Serve first, then generate each comp in reading order (assigned, pick, full-card hand, canon), writing its prompt sidecar as it lands (a.png gets a.png.json).
+- After the last comp or sketch lands (at once when this round makes none), hold `C:\Users\FindMeAnywhere\.cursor\skills\impeccable\scripts\impeccable.cmd serve-question --wait --key <key>`. If your shell hands back a session before --wait exits, keep polling that session until it exits; rerun --wait only after it exits 3 with no answer.
+- Build path: none recorded in .impeccable/config.json or .impeccable/config.local.json, so comp-led whenever image generation exists. Then put "buildPath": {"value": "comp", "toggle": true} in the payload; without image generation there is no toggle and the build is code-led. Never ask about the build path during the round; only when the ANSWER returns buildPathFlipped: true, offer once afterwards to keep the flipped value as the default.
+- The structured question tool is the fallback, never the first channel: take it when --start exits 2, when --wait exits 4 after the page closed unanswered, or when your harness cannot hold a blocking --wait at all (say so in your first reply). It carries the same options and asks nothing about the build path.

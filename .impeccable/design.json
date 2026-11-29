@@ -1,0 +1,292 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-28T23:35:00.000Z",
+  "title": "Design System: Wellness Tech",
+  "seededFrom": {
+    "world": "Depth Chamber Dive",
+    "seed": "17711cfd5a68e115"
+  },
+  "extensions": {
+    "colorMeta": {
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink Abyss",
+        "canonical": "#07131C",
+        "tonalRamp": ["#040A10", "#07131C", "#0C1C28", "#152A3A", "#2A4558", "#5A7588", "#A7C0D1", "#E8E2D6"]
+      },
+      "ocean": {
+        "role": "neutral",
+        "displayName": "Ocean Chamber",
+        "canonical": "#0C2433",
+        "tonalRamp": ["#06141C", "#0C2433", "#143348", "#1A445C", "#2E5F7A", "#5A8AA3", "#A7C0D1", "#D9E6EE"]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Ink Soft",
+        "canonical": "#1A3344",
+        "tonalRamp": ["#0C1C28", "#1A3344", "#254556", "#355A6E", "#4E7388", "#7A9AAD", "#B7CBD8", "#E8EEF2"]
+      },
+      "mist": {
+        "role": "secondary",
+        "displayName": "Mist Marine Snow",
+        "canonical": "#A7C0D1",
+        "tonalRamp": ["#2A4558", "#3E6074", "#5A7F94", "#7A9EB0", "#A7C0D1", "#C2D4E0", "#D9E6EE", "#F0F5F8"]
+      },
+      "stone": {
+        "role": "neutral",
+        "displayName": "Stone Reading",
+        "canonical": "#E8E2D6",
+        "tonalRamp": ["#3A362E", "#6B6458", "#9A9284", "#C4BBAE", "#E8E2D6", "#F0EBE3", "#F4F0E8", "#FAF8F4"]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper Elevated",
+        "canonical": "#F4F0E8",
+        "tonalRamp": ["#4A453C", "#7A7368", "#A8A094", "#D0C8BA", "#E8E2D6", "#F4F0E8", "#F7F4EE", "#FCFAF7"]
+      },
+      "brass": {
+        "role": "primary",
+        "displayName": "Brass Dive Lamp",
+        "canonical": "#B8924A",
+        "tonalRamp": ["#3A2E14", "#5C4720", "#8F7035", "#B8924A", "#C9A96E", "#D4BC8A", "#E5D4B0", "#F5ECD8"]
+      },
+      "brass-deep": {
+        "role": "primary",
+        "displayName": "Brass Deep",
+        "canonical": "#8F7035",
+        "tonalRamp": ["#2A2110", "#4A3818", "#6B5224", "#8F7035", "#B8924A", "#C9A96E", "#DCC9A0", "#F0E6D0"]
+      },
+      "signal": {
+        "role": "tertiary",
+        "displayName": "Signal",
+        "canonical": "#C45C4A",
+        "tonalRamp": ["#3A1814", "#6B2C24", "#943E32", "#C45C4A", "#D47A6A", "#E0A098", "#EFC8C2", "#F9E8E5"]
+      },
+      "cta-ink": {
+        "role": "neutral",
+        "displayName": "CTA Ink",
+        "canonical": "#FAF8F4",
+        "tonalRamp": ["#3A3834", "#6B6860", "#A09C94", "#D0CBC2", "#E8E2D6", "#F4F0E8", "#FAF8F4", "#FFFFFF"]
+      }
+    },
+    "typographyMeta": {
+      "display": { "displayName": "Display", "purpose": "Large facility titles outside the measured chamber." },
+      "headline": { "displayName": "Headline", "purpose": "Chamber tagline in Literata on stone." },
+      "title": { "displayName": "Title", "purpose": "Section titles such as floor wing names." },
+      "body": { "displayName": "Body", "purpose": "Floor descriptions and reading copy." },
+      "lead": { "displayName": "Lead", "purpose": "Supporting offers on secondary heroes." },
+      "label": { "displayName": "Label / Meta", "purpose": "Uppercase spaced Sora for CTAs, pillars, toggles." },
+      "nav": { "displayName": "Nav", "purpose": "Chamber header links." },
+      "wordmark": { "displayName": "Wordmark", "purpose": "Wellness Tech spaced uppercase beside brass mark." }
+    },
+    "shadows": [
+      {
+        "name": "lamp-hover",
+        "value": "0 14px 36px -16px rgba(184, 146, 74, 0.7)",
+        "purpose": "Primary button rest; deepens on hover."
+      },
+      {
+        "name": "lamp-hover-strong",
+        "value": "0 16px 40px -14px rgba(184, 146, 74, 0.85)",
+        "purpose": "Primary button hover lamp intensification."
+      },
+      {
+        "name": "room-lift",
+        "value": "0 22px 50px -28px rgba(0, 0, 0, 0.85)",
+        "purpose": "Room card hover lift only."
+      },
+      {
+        "name": "floor-shell",
+        "value": "0 40px 90px -48px rgba(0, 0, 0, 0.95)",
+        "purpose": "Explorer floor shell ambient containment."
+      },
+      {
+        "name": "depth-tick-lamp",
+        "value": "0 0 12px color-mix(in srgb, #B8924A 70%, transparent)",
+        "purpose": "Active depth-axis brass orb glow."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-out-expo",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Default easing for chamber, CTAs, rail, and depth transitions."
+      },
+      {
+        "name": "hero-ken",
+        "value": "hero-drift 28s ease-out-expo forwards (scale 1.02→1.06)",
+        "purpose": "Slow reception plate Ken Burns; disabled under reduced motion."
+      },
+      {
+        "name": "hero-copy-in",
+        "value": "0.95s ease-out-expo blur/clip/translate reveal",
+        "purpose": "Staggered entrance for wordmark, nav, headline, offer, CTAs."
+      },
+      {
+        "name": "rail-in",
+        "value": "0.65s ease-out-expo translateX fade",
+        "purpose": "Room rail / depth axis reveal."
+      },
+      {
+        "name": "depth-pulse",
+        "value": "2.8s ease-out-expo infinite brass glow on Explore strip",
+        "purpose": "Dive-computer feedback while depth stage is active."
+      },
+      {
+        "name": "aurora-pointer",
+        "value": "damp exp(-dt*3.2) toward pointer; sparkles + constellation opacity pulse",
+        "purpose": "Three.js currents respond to pointer; static when reduced motion."
+      }
+    ],
+    "breakpoints": [
+      { "name": "chamber-tighten", "value": "900px" },
+      { "name": "desktop-fluid", "value": "1280px" },
+      { "name": "chamber-max", "value": "1600px" }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Brass dive-lamp CTA for facility and Operate actions.",
+      "html": "<button class=\"ds-btn-primary\" type=\"button\">Explore floors</button>",
+      "css": ".ds-btn-primary { display: inline-flex; align-items: center; justify-content: center; border: none; border-radius: 2px; background: var(--brass, #B8924A); color: var(--ink, #07131C); padding: 0.95rem 1.5rem; font-family: Sora, ui-sans-serif, system-ui, sans-serif; font-size: 0.7rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; box-shadow: 0 14px 36px -16px rgba(184, 146, 74, 0.7); transition: background-color 200ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 200ms cubic-bezier(0.16, 1, 0.3, 1); cursor: pointer; } .ds-btn-primary:hover { background: var(--brass-deep, #8F7035); box-shadow: 0 16px 40px -14px rgba(184, 146, 74, 0.85); } .ds-btn-primary:focus-visible { outline: 2px solid var(--brass, #B8924A); outline-offset: 3px; }"
+    },
+    {
+      "name": "Ghost Button",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Secondary brass-outline control on translucent ink.",
+      "html": "<button class=\"ds-btn-ghost\" type=\"button\">Data Room</button>",
+      "css": ".ds-btn-ghost { display: inline-flex; align-items: center; justify-content: center; border-radius: 2px; border: 1px solid color-mix(in srgb, #B8924A 55%, transparent); background: color-mix(in srgb, #07131C 45%, transparent); color: var(--stone, #E8E2D6); padding: 0.95rem 1.5rem; font-family: Sora, ui-sans-serif, system-ui, sans-serif; font-size: 0.7rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; transition: border-color 200ms cubic-bezier(0.16, 1, 0.3, 1), background-color 200ms cubic-bezier(0.16, 1, 0.3, 1); cursor: pointer; } .ds-btn-ghost:hover { border-color: var(--brass, #B8924A); background: var(--ink-soft, #1A3344); } .ds-btn-ghost:focus-visible { outline: 2px solid var(--brass, #B8924A); outline-offset: 3px; }"
+    },
+    {
+      "name": "Explore Strip",
+      "kind": "button",
+      "refersTo": "button-explore",
+      "description": "Chamber primary CTA — solid brass 29px strip that advances depth.",
+      "html": "<button class=\"ds-btn-explore\" type=\"button\"><span>Explore floors →</span></button>",
+      "css": ".ds-btn-explore { display: flex; width: 100%; align-items: flex-start; justify-content: center; border: 0; background: transparent; padding-top: 9px; cursor: pointer; } .ds-btn-explore span { display: flex; height: 29px; width: 100%; align-items: center; justify-content: center; background: #B8924A; color: #FAF8F4; font-family: Sora, ui-sans-serif, system-ui, sans-serif; font-size: 12px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; transition: filter 500ms cubic-bezier(0.16, 1, 0.3, 1), transform 500ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-explore:hover span { filter: brightness(1.1); } .ds-btn-explore:focus-visible { outline: 2px solid var(--brass, #B8924A); outline-offset: 3px; }"
+    },
+    {
+      "name": "Data Room Strip",
+      "kind": "button",
+      "refersTo": "button-data-room",
+      "description": "Chamber secondary path — stone outline strip to investors.",
+      "html": "<a class=\"ds-btn-data\" href=\"#\"><span>Data Room →</span></a>",
+      "css": ".ds-btn-data { display: flex; width: 100%; align-items: flex-start; justify-content: center; padding-top: 9px; text-decoration: none; } .ds-btn-data span { display: flex; height: 29px; width: 100%; align-items: center; justify-content: center; border: 1px solid color-mix(in srgb, #E8E2D6 55%, transparent); background: transparent; color: #FAF8F4; font-family: Sora, ui-sans-serif, system-ui, sans-serif; font-size: 13px; font-weight: 500; letter-spacing: 0.2em; text-transform: uppercase; transition: border-color 200ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-btn-data:hover span { border-color: var(--brass, #B8924A); } .ds-btn-data:focus-visible { outline: 2px solid var(--brass, #B8924A); outline-offset: 3px; }"
+    },
+    {
+      "name": "Chamber Nav",
+      "kind": "nav",
+      "refersTo": "nav-link",
+      "description": "Uppercase Sora facility links; brass underline marks the active page.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Primary\"><a class=\"ds-nav__link is-active\" href=\"#\">Flagship</a><a class=\"ds-nav__link\" href=\"#\">JOA</a><a class=\"ds-nav__link\" href=\"#\">KIAN Privé</a><a class=\"ds-nav__link\" href=\"#\">Data Room</a></nav>",
+      "css": ".ds-nav { display: flex; align-items: center; justify-content: flex-end; gap: 0.55rem; } .ds-nav__link { padding: 0.25rem 0.5rem; font-family: Sora, ui-sans-serif, system-ui, sans-serif; font-size: 13.5px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase; text-decoration: none; color: var(--mist, #A7C0D1); transition: color 200ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-nav__link:hover { color: var(--stone, #E8E2D6); } .ds-nav__link.is-active { color: var(--brass, #B8924A); text-decoration: underline; text-decoration-color: var(--brass, #B8924A); text-underline-offset: 5px; } .ds-nav__link:focus-visible { outline: 2px solid var(--brass, #B8924A); outline-offset: 3px; }"
+    },
+    {
+      "name": "Floor Toggle",
+      "kind": "chip",
+      "refersTo": "floor-toggle-active",
+      "description": "Segmented Floor 1 / Floor 2 control with brass active fill.",
+      "html": "<div class=\"ds-floor-toggle\" role=\"group\"><button class=\"ds-floor-toggle__btn is-active\" type=\"button\">Floor 1</button><button class=\"ds-floor-toggle__btn\" type=\"button\">Floor 2</button></div>",
+      "css": ".ds-floor-toggle { display: inline-flex; overflow: hidden; border-radius: 2px; border: 1px solid color-mix(in srgb, #B8924A 40%, transparent); } .ds-floor-toggle__btn { border: 0; background: transparent; padding: 0.75rem 1.25rem; font-family: Sora, ui-sans-serif, system-ui, sans-serif; font-size: 0.68rem; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: var(--mist, #A7C0D1); cursor: pointer; transition: background-color 200ms cubic-bezier(0.16, 1, 0.3, 1), color 200ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-floor-toggle__btn:hover { background: var(--ink-soft, #1A3344); color: var(--stone, #E8E2D6); } .ds-floor-toggle__btn.is-active { background: var(--brass, #B8924A); color: var(--ink, #07131C); font-weight: 600; } .ds-floor-toggle__btn:focus-visible { outline: 2px solid var(--brass, #B8924A); outline-offset: 3px; }"
+    },
+    {
+      "name": "Room Card",
+      "kind": "card",
+      "refersTo": "room-card",
+      "description": "Snap-rail unit: ocean shell, facility photo, stone placard.",
+      "html": "<article class=\"ds-room-card\"><div class=\"ds-room-card__photo\" role=\"img\" aria-label=\"Reception lounge\"></div><div class=\"ds-room-card__placard\"><div class=\"ds-room-card__code\">R-01</div><h4 class=\"ds-room-card__name\">Reception & Lounge</h4><p class=\"ds-room-card__meta\">1,240 sqft</p></div></article>",
+      "css": ".ds-room-card { overflow: hidden; border-radius: 2px; border: 1px solid color-mix(in srgb, #B8924A 30%, transparent); background: var(--ocean, #0C2433); width: 24rem; max-width: 100%; font-family: Sora, ui-sans-serif, system-ui, sans-serif; transition: transform 320ms cubic-bezier(0.16, 1, 0.3, 1), box-shadow 320ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-room-card:hover { transform: translateY(-3px); box-shadow: 0 22px 50px -28px rgba(0, 0, 0, 0.85); } .ds-room-card__photo { aspect-ratio: 4 / 3; background: linear-gradient(160deg, #1A3344, #07131C 70%); } .ds-room-card__placard { border-top: 1px solid color-mix(in srgb, #B8924A 20%, transparent); background: var(--paper, #F4F0E8); padding: 1rem; color: var(--ocean, #0C2433); } .ds-room-card__code { font-family: ui-monospace, monospace; font-size: 0.55rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--brass-deep, #8F7035); } .ds-room-card__name { margin: 0.35rem 0 0; font-family: Literata, Georgia, serif; font-size: 1.15rem; font-weight: 600; letter-spacing: -0.01em; line-height: 1.2; } .ds-room-card__meta { margin: 0.35rem 0 0; font-family: ui-monospace, monospace; font-size: 0.55rem; letter-spacing: 0.12em; color: var(--brass-deep, #8F7035); }"
+    },
+    {
+      "name": "Operate Input",
+      "kind": "input",
+      "refersTo": "input-field",
+      "description": "Admin / investor field — ink fill with brass focus border.",
+      "html": "<label class=\"ds-field\">Email<input class=\"ds-input\" type=\"email\" placeholder=\"you@firm.com\" /></label>",
+      "css": ".ds-field { display: flex; flex-direction: column; gap: 0.4rem; font-family: Sora, ui-sans-serif, system-ui, sans-serif; font-size: 0.68rem; font-weight: 500; letter-spacing: 0.16em; text-transform: uppercase; color: var(--mist, #A7C0D1); } .ds-input { width: 100%; border-radius: 2px; border: 1px solid color-mix(in srgb, #B8924A 35%, transparent); background: var(--ink, #07131C); padding: 0.5rem 0.75rem; font-family: Sora, ui-sans-serif, system-ui, sans-serif; font-size: 0.875rem; font-weight: 400; letter-spacing: 0.01em; text-transform: none; color: var(--stone, #E8E2D6); } .ds-input::placeholder { color: color-mix(in srgb, #A7C0D1 60%, transparent); } .ds-input:focus { outline: none; border-color: var(--brass, #B8924A); } .ds-input:focus-visible { outline: 2px solid var(--brass, #B8924A); outline-offset: 3px; }"
+    },
+    {
+      "name": "Depth Axis",
+      "kind": "custom",
+      "refersTo": "nav-link-active",
+      "description": "Vertical Surface / Floor 1 / Floor 2 dive-computer control.",
+      "html": "<div class=\"ds-depth\" role=\"listbox\" aria-label=\"Depth stages\"><span class=\"ds-depth__line\" aria-hidden=\"true\"></span><button class=\"ds-depth__tick\" type=\"button\" role=\"option\"><span class=\"ds-depth__label\">Surface</span></button><button class=\"ds-depth__tick is-active\" type=\"button\" role=\"option\" aria-selected=\"true\"><span class=\"ds-depth__label\">Floor 1</span></button><button class=\"ds-depth__tick\" type=\"button\" role=\"option\"><span class=\"ds-depth__label\">Floor 2</span></button></div>",
+      "css": ".ds-depth { position: relative; display: flex; flex-direction: column; justify-content: space-between; height: 220px; padding: 0.5rem 0 0.5rem 0.85rem; font-family: Sora, ui-sans-serif, system-ui, sans-serif; } .ds-depth__line { position: absolute; left: 0.35rem; top: 0.5rem; bottom: 0.5rem; width: 1px; background: linear-gradient(to bottom, transparent, #A7C0D1, #B8924A, #A7C0D1, transparent); opacity: 0.55; } .ds-depth__tick { position: relative; z-index: 1; border: 0; background: transparent; padding: 0 0 0 0.85rem; text-align: left; cursor: pointer; } .ds-depth__label { display: block; font-size: 0.58rem; font-weight: 500; letter-spacing: 0.18em; text-transform: uppercase; color: var(--mist, #A7C0D1); } .ds-depth__tick.is-active .ds-depth__label { color: var(--brass, #B8924A); } .ds-depth__tick.is-active .ds-depth__label::before { content: \"\"; position: absolute; left: 0.15rem; top: 0.35em; width: 6px; height: 6px; border-radius: 50%; background: var(--brass, #B8924A); box-shadow: 0 0 12px color-mix(in srgb, #B8924A 70%, transparent); } .ds-depth__tick:focus-visible { outline: 2px solid var(--brass, #B8924A); outline-offset: 3px; }"
+    },
+    {
+      "name": "Wordmark",
+      "kind": "custom",
+      "refersTo": "nav-link",
+      "description": "Brass mark disc + Wellness Tech spaced uppercase.",
+      "html": "<a class=\"ds-wordmark\" href=\"#\" aria-label=\"Wellness Tech home\"><span class=\"ds-wordmark__mark\" aria-hidden=\"true\"><span class=\"ds-wordmark__dot\"></span></span><span class=\"ds-wordmark__text\">Wellness Tech</span></a>",
+      "css": ".ds-wordmark { display: inline-flex; align-items: center; gap: 0.55rem; color: var(--stone, #E8E2D6); text-decoration: none; } .ds-wordmark__mark { display: grid; place-items: center; width: 18px; height: 18px; border-radius: 9999px; border: 1.5px solid var(--brass, #B8924A); } .ds-wordmark__dot { display: block; width: 6px; height: 6px; border-radius: 9999px; background: var(--brass, #B8924A); } .ds-wordmark__text { font-family: Sora, ui-sans-serif, system-ui, sans-serif; font-size: 16px; font-weight: 700; line-height: 1; letter-spacing: 0.18em; text-transform: uppercase; } .ds-wordmark:focus-visible { outline: 2px solid var(--brass, #B8924A); outline-offset: 3px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Depth Chamber Dive",
+    "overview": "The facility experience is a dive, not a brochure. Ink and ocean form the abyssal chamber; reception photography emerges through mist on the right; brass acts as dive lamps — rare, warm, decisive. Literata carries clinical publishing gravity; Sora keeps Operate chrome precise. Depth is staged (Surface / Floor 1 / Floor 2), then the living wall of rooms snaps past as whole photographic units.\n\nDensity is cinematic in the first viewport and scan-first below the fold: one chamber composition, then floor exploration and placard reading. WebGL aurora and pointer currents supply atmosphere; they never replace photography or brand lettering. Investor and admin surfaces stay stone/paper reading fields with brass underlines — Operate mode inside the same world, not a second brand.\n\nConfirmed rejections: flat clinical SaaS hero-plus-card-grid; purple SaaS gradients; cream-and-terracotta wellness cliché; Inter/Outfit as the UI face.",
+    "keyCharacteristics": [
+      "Abyssal dark ground with mist secondary type and brass as sole warm accent",
+      "Literata display + Sora UI pairing",
+      "Measured chamber first viewport (1280×720 aspect) with reception plates + depth axis + rail peek",
+      "Three.js aurora / pointer currents as signature atmosphere",
+      "Hairline geometry (≈2px) and tonal borders over soft card chrome",
+      "Room rail snap units with stone placards after the dive"
+    ],
+    "rules": [
+      {
+        "name": "The One Lamp Rule",
+        "body": "Brass is the sole warm accent for actions, focus rings, and active depth. Do not introduce a second accent hue on facility surfaces.",
+        "section": "colors"
+      },
+      {
+        "name": "The Abyss Ground Rule",
+        "body": "Facility pages open on ink/ocean, not paper. Stone/paper appear as reading inserts (placards, databank), not as the first-viewport field.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two-Face Rule",
+        "body": "Literata for display/title/headline only; Sora for all UI chrome. Do not invert the pairing.",
+        "section": "typography"
+      },
+      {
+        "name": "The Placard Case Rule",
+        "body": "Controls and meta speak in spaced uppercase Sora; the tagline headline stays sentence-case Literata.",
+        "section": "typography"
+      },
+      {
+        "name": "The Chamber Topology Rule",
+        "body": "First-viewport regions stay percentage-relative to the 1280×720 frame. Do not rebuild the hero as a stacked marketing column on desktop.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Tonal Depth Rule",
+        "body": "Prefer ink/ocean layering, photography, and aurora over multi-layer drop shadows. Shadows answer to interaction or shell containment.",
+        "section": "elevation"
+      },
+      {
+        "name": "The Hairline Geometry Rule",
+        "body": "Default radius is 2px. Do not drift toward large rounded cards or pill clusters on facility surfaces.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do open facility surfaces on ink/ocean with Literata headline and Sora chrome.",
+      "Do keep brass as the only warm action accent (One Lamp Rule).",
+      "Do preserve chamber percentage topology and the depth axis + rail peek in the first viewport.",
+      "Do snap room photography as whole units; lead with real facility plates.",
+      "Do honor prefers-reduced-motion (static aurora, no Ken Burns, no copy blur reveals)."
+    ],
+    "donts": [
+      "Don't rebuild the first viewport as a card grid, stats strip, or stacked marketing column on desktop.",
+      "Don't introduce purple SaaS fills, cream-terracotta clichés, or a second accent hue beside brass.",
+      "Don't use Inter, Outfit, or system-ui as the display or primary UI face.",
+      "Don't float badges, stickers, or detached promo chips on the reception photography.",
+      "Don't soften facility geometry into large radii or pill clusters."
+    ]
+  }
+}

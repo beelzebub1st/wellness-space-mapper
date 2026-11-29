@@ -1,0 +1,43 @@
+{
+  "title": "Approve the composition",
+  "question": "Depth Chamber Dive is locked. Which first-viewport composition should we build?",
+  "options": [
+    {
+      "id": "comp-a",
+      "kind": "dealt",
+      "label": "Chamber + rail peek",
+      "kicker": "DECISION COMP",
+      "thesis": "Mist chamber with reception emerging right; depth ticks; room rail peeks at the fold.",
+      "palette": ["#07131C", "#0C2433", "#A7C0D1", "#B8924A", "#E8E2D6"],
+      "materials": ["WebGL mist", "facility photo", "brass lamps", "depth axis"],
+      "viewport": "Headline and CTAs bottom-left; photo through mist; Surface/Floor ticks; rail strip at fold.",
+      "risk": "Closest to a premium clinical hero if the mist reads as overlay only.",
+      "comp": ".impeccable/mocks/decision/assigned.png"
+    },
+    {
+      "id": "comp-b",
+      "kind": "dealt",
+      "label": "Dive column lead",
+      "kicker": "VARIATION",
+      "thesis": "A wide dive column owns the left third; photography is fully submerged; the rail curves as a living wall.",
+      "palette": ["#07131C", "#0C2433", "#A7C0D1", "#B8924A", "#E8E2D6"],
+      "materials": ["dive column", "particle mist", "curved rail", "brass marker"],
+      "viewport": "Depth stages rule reading order; Explore floors advances the marker; rooms integrate into mist.",
+      "risk": "Column can overpower the photography if mist is too heavy.",
+      "comp": ".impeccable/mocks/depth-comp-b.png"
+    },
+    {
+      "id": "comp-c",
+      "kind": "dealt",
+      "label": "Lit plate in fluid",
+      "kicker": "VARIATION",
+      "thesis": "Almost all fluid field; one brass-lit photographic plate floats mid-depth as the focal.",
+      "palette": ["#07131C", "#0C2433", "#A7C0D1", "#B8924A", "#E8E2D6"],
+      "materials": ["GPU fluid", "marine snow", "single plate", "depth ticks"],
+      "viewport": "Quiet margin for headline and CTAs; plate is the subject; more plates ascend below.",
+      "risk": "Most theatrical — rooms must stay legible as real spaces.",
+      "comp": ".impeccable/mocks/depth-comp-c.png"
+    }
+  ],
+  "steer": true
+}

@@ -1,0 +1,62 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1795446962617,
+      "tag": "0000_create_investor_access_log",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1795456008280,
+      "tag": "0001_investor_accounts",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1795456365355,
+      "tag": "0002_investor_questions",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1795470909595,
+      "tag": "0003_investor_portal_extras",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1795471811186,
+      "tag": "0004_investor_activity",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1795472157742,
+      "tag": "0005_site_visitor_log",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1795474054910,
+      "tag": "0006_investor_dashboard",
+      "breakpoints": true
+    },
+    {
+      "idx": 7,
+      "version": "7",
+      "when": 1795600000000,
+      "tag": "0007_investor_qa_audit",
+      "breakpoints": true
+    }
+  ]
+}

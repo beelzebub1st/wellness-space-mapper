@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 432 122.42" role="img" aria-label="Wellness Tech">
+  <path fill="none" stroke="#E8E2D6" stroke-width="9" d="m75.5,5.21l48,28v56l-48,28-48-28v-56L75.5,5.21Z"/>
+  <circle fill="#C9A96E" cx="5.5" cy="61.21" r="5.5"/>
+  <path fill="none" stroke="#C9A96E" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" d="m5.5,61.21h36l10-28,10,60,10-52,10,40,10-20h338"/>
+  <text fill="#E8E2D6" font-family="Georgia, serif" font-weight="700" font-size="44" transform="translate(139.5 53.21)">Wellness</text>
+  <text fill="#C9A96E" font-family="Segoe UI, sans-serif" font-weight="600" font-size="44" transform="translate(337.5 53.21)"><tspan letter-spacing="-.1em">T</tspan><tspan>ech</tspan></text>
+  <text fill="#A7C0D1" font-family="Segoe UI, sans-serif" font-size="22" letter-spacing=".35em" transform="translate(144.83 89.36)">FACILITIES</text>
+</svg>
