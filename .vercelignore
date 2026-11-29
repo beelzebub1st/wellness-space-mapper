@@ -1,0 +1,12 @@
+.env
+.env.docker
+.env.local
+.git
+.impeccable
+.playwright-mcp
+node_modules
+.next
+docker
+drizzle
+*.md
+!README.md
