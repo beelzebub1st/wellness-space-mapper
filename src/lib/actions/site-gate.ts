@@ -12,10 +12,13 @@ import { isDemoMode } from "@/lib/demo/store";
 function siteCredentials() {
   const email = String(process.env.SITE_GATE_EMAIL ?? "guest@wellnesstech.local")
     .trim()
+    .replace(/\r/g, "")
     .toLowerCase();
-  const password =
-    process.env.SITE_GATE_PASSWORD ??
-    (isDemoMode() ? "SiteAccess1!" : "");
+  const password = String(
+    process.env.SITE_GATE_PASSWORD ?? (isDemoMode() ? "SiteAccess1!" : ""),
+  )
+    .trim()
+    .replace(/\r/g, "");
   return { email, password };
 }
 
